@@ -1,2 +1,2 @@
-# DS_ADS_2027
-Host defense systems and phage anti-defense systems.
+# Citation
+Citation information will be provided upon publication or release of the associated manuscript.
